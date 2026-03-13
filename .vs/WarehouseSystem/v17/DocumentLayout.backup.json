@@ -1,0 +1,186 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|c:\\users\\user\\source\\repos\\warehousesystem\\warehousesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|solutionrelative:warehousesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|c:\\users\\user\\source\\repos\\warehousesystem\\warehousesystem\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|solutionrelative:warehousesystem\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|c:\\users\\user\\source\\repos\\warehousesystem\\warehousesystem\\repository\\warehouserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|solutionrelative:warehousesystem\\repository\\warehouserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|c:\\users\\user\\source\\repos\\warehousesystem\\warehousesystem\\services\\analyticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|solutionrelative:warehousesystem\\services\\analyticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|c:\\users\\user\\source\\repos\\warehousesystem\\warehousesystem\\services\\inventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|solutionrelative:warehousesystem\\services\\inventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|c:\\users\\user\\source\\repos\\warehousesystem\\warehousesystem\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|solutionrelative:warehousesystem\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|c:\\users\\user\\source\\repos\\warehousesystem\\warehousesystem\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|solutionrelative:warehousesystem\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|c:\\users\\user\\source\\repos\\warehousesystem\\warehousesystem\\models\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|solutionrelative:warehousesystem\\models\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|c:\\users\\user\\source\\repos\\warehousesystem\\warehousesystem\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|solutionrelative:warehousesystem\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|c:\\users\\user\\source\\repos\\warehousesystem\\warehousesystem\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10F06E83-8200-4D4C-B33B-3C0517FD1FE7}|WarehouseSystem\\WarehouseSystem.csproj|solutionrelative:warehousesystem\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "WarehouseSystem\\DataSeeder.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\DataSeeder.cs",
+              "RelativeToolTip": "WarehouseSystem\\DataSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T15:16:51.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AnalyticsService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Services\\AnalyticsService.cs",
+              "RelativeDocumentMoniker": "WarehouseSystem\\Services\\AnalyticsService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Services\\AnalyticsService.cs",
+              "RelativeToolTip": "WarehouseSystem\\Services\\AnalyticsService.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T15:01:09.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "WarehouseSystem\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Services\\OrderService.cs",
+              "RelativeToolTip": "WarehouseSystem\\Services\\OrderService.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAswI4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:51:37.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InventoryService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Services\\InventoryService.cs",
+              "RelativeDocumentMoniker": "WarehouseSystem\\Services\\InventoryService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Services\\InventoryService.cs",
+              "RelativeToolTip": "WarehouseSystem\\Services\\InventoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:49:37.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WarehouseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Repository\\WarehouseRepository.cs",
+              "RelativeDocumentMoniker": "WarehouseSystem\\Repository\\WarehouseRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Repository\\WarehouseRepository.cs",
+              "RelativeToolTip": "WarehouseSystem\\Repository\\WarehouseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:48:04.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Models\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "WarehouseSystem\\Models\\OrderStatus.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Models\\OrderStatus.cs",
+              "RelativeToolTip": "WarehouseSystem\\Models\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:42:45.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "WarehouseSystem\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Models\\OrderItem.cs",
+              "RelativeToolTip": "WarehouseSystem\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:42:08.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Program.cs",
+              "RelativeDocumentMoniker": "WarehouseSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Program.cs",
+              "RelativeToolTip": "WarehouseSystem\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:41:01.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "WarehouseSystem\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Models\\Order.cs",
+              "RelativeToolTip": "WarehouseSystem\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:42:58.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "WarehouseSystem\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\WarehouseSystem\\WarehouseSystem\\Models\\Product.cs",
+              "RelativeToolTip": "WarehouseSystem\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:41:35.368Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
